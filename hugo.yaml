@@ -1,0 +1,126 @@
+
+baseURL: https://examplesite.com/ # Replace
+languageCode: en-us
+title: MyHugoBlog # Replace
+theme: ["PaperMod"]
+
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+
+params:
+  env: production
+  title: My Hugo Blog # Replace
+  description: "An example description" # Replace
+  keywords: [Blog, Portfolio, PaperMod]
+  author: quexeky
+  images: ["/apple-touch-icon.png"]
+  DateFormat: "January 2, 2006"
+  defaultTheme: auto # dark, light
+  disableThemeToggle: false
+
+
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: false
+  ShowRssButtonInSectionTermList: true
+  UseHugoToc: true
+  disableSpecial1stPost: false
+  disableScrollToTop: false
+  comments: true
+  hidemeta: false
+  hideSummary: true
+  showtoc: true
+  tocopen: false
+
+
+  assets:
+    disableHLJS: true # to disable highlight.js
+    disableFingerprinting: false # Ensures that cache is updated whenever new content is added
+
+
+  label:
+    text: "Home"
+    icon: /apple-touch-icon.png
+    iconHeight: 35
+
+
+  # home-info mode
+  homeInfoParams:
+    Title: "Hi there \U0001F44B"
+    Content: | 
+      This is an example Content description # Replace
+
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/YOUR_GITHUB_USER" # Replace
+    - name: linkedin
+      url: "https://linkedin.com/in/YOUR_LINKEDIN_USER" # Replace
+
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    ignoreLocation: true
+    limit: 10 # refer: https://www.fusejs.io/api/methods.html#search
+    keys: ["title", "permalink", "summary", "content", "tags"]
+
+
+
+  cover:
+    hidden: true # hide everywhere but not in structured data
+    hiddenInList: true # hide on list pages and home
+    hiddenInSingle: true # hide on single page
+
+
+
+
+menu:
+  main:
+    - identifier: tags
+      name: tags
+      url: /tags/
+      weight: 20
+    - identifier: search
+      name: search
+      url: /search/
+      weight: 1
+    - identifier: rss
+      name: RSS
+      url: /index.xml
+      weight: 40
+
+
+# Read: https://github.com/adityatelange/hugo-PaperMod/wiki/FAQs#using-hugos-syntax-highlighter-chroma
+pygmentsUseClasses: true
+markup:
+  highlight:
+    noClasses: false
+    anchorLineNos: false
+    codeFences: true
+    guessSyntax: true
+    style: monokai
+    lineNos: true
+
